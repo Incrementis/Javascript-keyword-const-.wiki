@@ -1,4 +1,4 @@
-### Welcome to the Javascript-keyword-const- wiki!
+# Welcome to the Javascript-keyword-const- wiki!
 
 There are javascript implementations which handle various features in a different way.
 In this case the focus lies in the keyword _**const**_.
