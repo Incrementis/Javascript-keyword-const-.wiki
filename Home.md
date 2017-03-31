@@ -6,4 +6,4 @@ Some js implementations allow _**const**_ to be used like the keyword _**var**_ 
 
 The _**Javascript-keyword-const-**_ project shall help to identify which one of those supports is given by understanding the outcome.
 
-Just download the files and execute _**index.html**_. Note that all files should be placed in the same folder so that the function of the code is guaranteed.
+Just download the files and execute _**index.html**_. Note that all files should be placed in the same folder so that the functionality of the code is guaranteed.
