@@ -1,5 +1,9 @@
 # Welcome to the Javascript-keyword-const- wiki!
 
+<sub>This repository is part of a larger <a href="https://github.com/Incrementis/Repository-INDEX-/wiki/Effective-Javascript">project!</a></sub>
+
+***
+
 There are javascript implementations which handle various features in a different way.
 In this case the focus lies in the keyword _**const**_.
 Some js implementations allow _**const**_ to be used like the keyword _**var**_ and in others it is used as a constant.
