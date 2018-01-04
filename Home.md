@@ -2,6 +2,8 @@
 
 <sub>This repository is part of a larger <a href="https://github.com/Incrementis/Repository-INDEX-/wiki/Effective-Javascript">project!</a></sub>
 
+
+[ :arrow_forward: NEXT PROJECT](https://github.com/Incrementis/Javascript-strict-mode-/wiki)
 ***
 
 There are javascript implementations which handle various features in a different way.
