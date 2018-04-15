@@ -1,6 +1,6 @@
 # Welcome to the Javascript-keyword-const- wiki!
 
-<sub>This repository is part of a larger <a href="https://github.com/Incrementis/Repository-INDEX-/wiki/Effective-Javascript">project!</a></sub>
+<sub>This repository is part of a larger <a href="https://github.com/Incrementis/Repository-INDEX-/wiki/Effective-Javascript-Repositories">project!</a></sub>
 
 
 [ :arrow_forward: NEXT PROJECT](https://github.com/Incrementis/Javascript-strict-mode-/wiki)
